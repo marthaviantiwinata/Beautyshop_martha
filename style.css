@@ -1,0 +1,289 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* TEMA: ELEGANT ROSE GOLD & BLUSH PINK */
+:root {
+    --primary-color: #B76E79; /* Rose Gold/Dusty Rose (Aksen, Harga) */
+    --secondary-color: #4A4A4A; /* Charcoal Gray (Teks Utama, Footer) */
+    --background-color: #FAF9F6; /* Creamy White (Background Halaman) */
+    --card-bg: #FFFFFF; /* Putih Bersih (Latar Belakang Card) */
+    --cta-color: #FFB6C1; /* Blush Pink (Tombol CTA/Kontras) */
+    --text-dark: #4A4A4A;
+    --text-light: #FFFFFF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: var(--background-color);
+    color: var(--text-dark);
+}
+
+/* HEADER */
+header {
+    background-color: var(--card-bg);
+    padding: 18px 5%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.website-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    /* Gradien Rose Gold */
+    background: -webkit-linear-gradient(45deg, var(--primary-color), #DDA0DD);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 10px; 
+}
+
+.logo-icon {
+    font-size: 2.5em;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px; 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    padding: 10px 0;
+    display: block;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.cart-icon {
+    font-size: 1.5em;
+    cursor: pointer;
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7em;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 5%;
+    background: var(--card-bg); 
+    border-bottom: 5px solid var(--primary-color); 
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.8em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+.hero-subtitle {
+    font-size: 1.3em;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.btn-shop-now {
+    background-color: var(--cta-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1em;
+    display: inline-block;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 2px solid var(--cta-color);
+}
+
+.btn-shop-now:hover {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+.hero-image-placeholder {
+    width: 40%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: var(--primary-color);
+}
+
+/* PRODUK */
+main {
+    padding: 40px 5%;
+}
+
+.product-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--secondary-color); 
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding-bottom: 40px; /* Tambahkan padding agar footer tidak menempel */
+}
+
+.product-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #eee;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: #ccc; 
+}
+
+.product-desc {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.product-price {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.btn-add-cart {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-add-cart:hover {
+    background-color: var(--primary-color);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--secondary-color);
+    color: var(--card-bg);
+    font-size: 0.9em;
+}
+
+/* Media Query (Responsif) */
+@media (max-width: 768px) {
+    .header-main {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        margin-top: 10px;
+        justify-content: center;
+    }
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 5%;
+    }
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+    .hero-image-placeholder {
+        width: 80%;
+        height: 250px;
+    }
+    .hero-title {
+        font-size: 2.8em;
+    }
+}

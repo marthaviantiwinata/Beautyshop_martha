@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty_Shop - Toko Kosmetik & Skincare Online Terbaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-main">
+            <div class="logo-container">
+                <span class="logo-icon">✨</span>
+                <h1 class="website-title">Beauty_Shop</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#skincare">Skincare</a></li>
+                    <li><a href="#makeup">Makeup</a></li>
+                    <li><a href="#tools">Alat Kecantikan</a></li>
+                    </ul>
+            </nav>
+            <div class="cart-icon" onclick="alert('Keranjang belanja (fungsionalitas penuh memerlukan backend)')">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Wujudkan Kecantikan Terbaik Anda!</h1>
+                <p class="hero-subtitle">Beauty_Shop menyediakan koleksi terlengkap Skincare dan Makeup berkualitas tinggi untuk kilau alami setiap wanita.</p>
+                <a href="#skincare" class="btn-shop-now">Belanja Sekarang</a>
+            </div>
+            <img src="./img/model.jpg" alt="Ilustrasi Produk Kecantikan" class="hero-image-placeholder">
+        </section>
+        
+        <section id="skincare" class="product-section">
+            <h2>✨ Kategori Skincare Pilihan</h2>
+            <div class="product-grid">
+                
+                <div class="product-card" data-name="Daily Moisturizer">
+                    <img src="./img/Moisturizer Skintific.jpg" alt="Moisturizer Wajah" class="product-img">
+                    <h3 class="product-name">Moisturizer Skintific</h3>
+                    <p class="product-desc">Pelembap ringan dengan Hyaluronic Acid dan Niacinamide.</p>
+                    <p class="product-price">Rp 75.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Moisturizer Skintific', 75000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Sunscreen Wardah">
+                    <img src="./img/Sunscreen Wardah.png" alt="Sunscreen SPF 50" class="product-img">
+                    <h3 class="product-name">Sunscreen Wardah SPF 50</h3>
+                    <p class="product-desc">Perlindungan maksimal dari sinar UVA/UVB, tidak lengket.</p>
+                    <p class="product-price">Rp 89.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Sunscreen Wardah SPF 50', 89000)">+ Keranjang</button>
+                </div>
+                
+                <div class="product-card" data-name="Toner Npure">
+                    <img src="./img/Toner Npure.png" alt="Toner Wajah" class="product-img">
+                    <h3 class="product-name">Toner Npure</h3>
+                    <p class="product-desc">Menyeimbangkan pH kulit dan membersihkan pori-pori.</p>
+                    <p class="product-price">Rp 55.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Toner Npure', 55000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Lipbalm Pinkflash">
+                    <img src="./img/Lipbalm Pinkflash.jpg" alt="Tinted Lipbalm" class="product-img">
+                    <h3 class="product-name">Pink Kiss Lip Balm</h3>
+                    <p class="product-desc">Melembapkan bibir kering dengan sedikit warna natural.</p>
+                    <p class="product-price">Rp 45.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Lipbalm Pinkflash', 45000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Clay Mask">
+                    <img src="./img/Pore Clay Mask Skintific.jpg" alt="Pore Cleansing Mask" class="product-img">
+                    <h3 class="product-name">Pore Cleansing Clay Mask</h3>
+                    <p class="product-desc">Masker untuk mengecilkan pori dan mengurangi minyak berlebih.</p>
+                    <p class="product-price">Rp 99.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Clay Mask Skintific', 99000)">+ Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="makeup" class="product-section">
+            <h2>💄 Koleksi Makeup Terbaru</h2>
+            <div class="product-grid">
+                
+                <div class="product-card" data-name="Matte Lipstick">
+                    <img src="./img/lipstick makeover.jpg" alt="Lipstick Matte" class="product-img">
+                    <h3 class="product-name">Matte Lipstick (Makeover)</h3>
+                    <p class="product-desc">Lipstick tahan lama dengan hasil akhir matte yang nyaman.</p>
+                    <p class="product-price">Rp 95.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Lipstick makeover', 95000)">+ Keranjang</button>
+                </div>
+                
+                <div class="product-card" data-name="Eyeshadow Palette">
+                    <img src="./img/eyeshadow.webp" alt="Eyeshadow Palette" class="product-img">
+                    <h3 class="product-name">Eyeshadow Palette</h3>
+                    <p class="product-desc">12 warna netral dan shimmer untuk tampilan sehari-hari.</p>
+                    <p class="product-price">Rp 150.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Eyeshadow Palette', 150000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Cream Blush On">
+                    <img src="./img/blush on krim.jpg" alt="Blush On Cream" class="product-img">
+                    <h3 class="product-name">Cream Blush</h3>
+                    <p class="product-desc">Blush on krim dengan pigmen tinggi, mudah dibaurkan.</p>
+                    <p class="product-price">Rp 60.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Cream Blush', 60000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Waterproof Mascara">
+                    <img src="./img/maskara waterproof.webp" alt="Mascara Anti Air" class="product-img">
+                    <h3 class="product-name">Mascara Waterproof</h3>
+                    <p class="product-desc">Membuat bulu mata lentik dan tebal, anti luntur.</p>
+                    <p class="product-price">Rp 78.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Mascara Waterproof', 78000)">+ Keranjang</button>
+                </div>
+
+                <div class="product-card" data-name="Pensil Alis">
+                    <img src="./img/Micro Brow Pencil (Dark Brown).jpg" alt="Eyebrow Pencil" class="product-img">
+                    <h3 class="product-name">Micro Brow Pencil (Dark Brown)</h3>
+                    <p class="product-desc">Pensil alis dengan ujung micro untuk hasil natural.</p>
+                    <p class="product-price">Rp 40.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Micro Brow Pencil', 40000)">+ Keranjang</button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="tools" class="product-section">
+            <h2>🧰 Alat Kecantikan</h2>
+            <div class="product-grid">
+                
+                <div class="product-card" data-name="Beauty Blender">
+                    <img src="./img/Beauty Blender.jpg" alt="Beauty Blender" class="product-img">
+                    <h3 class="product-name">Seamless Beauty Blender</h3>
+                    <p class="product-desc">Spons lembut untuk aplikasi foundation dan concealer.</p>
+                    <p class="product-price">Rp 35.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('Seamless Beauty Blender', 35000)">+ Keranjang</button>
+                </div>
+                
+                <div class="product-card" data-name="Brush Set">
+                    <img src="./img/12 Pcs Brush Set.png" alt="12 Pcs Brush Set" class="product-img">
+                    <h3 class="product-name">12 Pcs Brush Set</h3>
+                    <p class="product-desc">Set kuas lengkap untuk wajah dan mata, bulu sintetis halus.</p>
+                    <p class="product-price">Rp 180.000</p>
+                    <button class="btn-add-cart" onclick="addToCart('12 Pcs Brush Set', 180000)">+ Keranjang</button>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+    <footer>
+        <p>&copy; 2025 Beauty_Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
